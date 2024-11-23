@@ -9,3 +9,6 @@ scratch.*
 .phpunit.result.cache
 html-coverage/
 book/dist
+tools/
+.phpdoc/build
+.phpdoc/cache

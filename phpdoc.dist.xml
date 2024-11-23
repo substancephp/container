@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<phpdocumentor configVersion="3.0">
+  <version number="3.0">
+    <api format="php">
+      <source dsn=".">
+        <path>src</path>
+      </source>
+      <visibility>public</visibility>
+      <default-package-name>Container</default-package-name>
+      <include-source>false</include-source>
+      <markers>
+        <marker>TODO</marker>
+        <marker>FIXME</marker>
+      </markers>
+    </api>
+  </version>
+  <setting name="template.color" value="blue"/>
+</phpdocumentor>

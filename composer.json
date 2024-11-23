@@ -44,7 +44,9 @@
         "serve-coverage-report": "php -S localhost:3000 -t html-coverage",
         "cbf": "vendor/bin/phpcbf --standard=PSR12 src test testutil",
         "build-book": "mdbook build",
-        "serve-book": "mdbook serve"
+        "serve-watch-book": "mdbook serve",
+        "build-docs": "tools/phpdocumentor",
+        "serve-docs": "php -S localhost:3001 -t .phpdoc/build"
     },
     "scripts-descriptions": {
       "test": "Run the tests",
