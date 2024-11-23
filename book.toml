@@ -1,0 +1,30 @@
+[book]
+title = "SubstancePHP: Container"
+authors = ["Matthew Harvey"]
+description = "A simple, flexible, dependency injection container for PHP"
+src = "book/src"
+language = "en"
+text-direction = "ltr"
+
+[build]
+build-dir = "book/dist"
+create-missing = true
+use-default-preprocessors = true
+extra-watch-dirs = ["src"]
+
+[output.html]
+smart-punctuation = true
+git-repository-url = "https://github.com/substancephp/container"
+
+[output.html.playground]
+editable = false
+line-numbers = false
+
+[output.html.search]
+limit-results = 20
+use-boolean-and = true
+boost-title = 2
+boost-hierarchy = 2
+boost-paragraph = 1
+expand = true
+heading-split-level = 2

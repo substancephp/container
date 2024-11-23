@@ -8,3 +8,4 @@ scratch
 scratch.*
 .phpunit.result.cache
 html-coverage/
+book/dist
