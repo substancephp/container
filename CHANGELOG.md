@@ -1,5 +1,9 @@
 # Changelog
 
+### v0.6.2
+
+* xdebug no longer required except in dev
+
 ### v0.6.1
 
 * Documentation improvements
